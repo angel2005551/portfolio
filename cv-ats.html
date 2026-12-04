@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malak Alkainai - ATS-Friendly Resume</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #111827;
+            background-color: #f3f4f6;
+        }
+        a {
+            color: #0369a1;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        @media print {
+            body {
+                background: white !important;
+                padding: 0 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .page {
+                box-shadow: none !important;
+                border: none !important;
+                margin: 0 !important;
+                max-width: 100% !important;
+                padding: 0 !important;
+            }
+            a {
+                text-decoration: none !important;
+                color: #111827 !important;
+            }
+            @page {
+                size: A4;
+                margin: 10mm 14mm;
+            }
+        }
+    </style>
+</head>
+<body class="py-8 px-4 flex flex-col items-center justify-center min-h-screen">
+
+    <!-- Top Action Bar (No Print) -->
+    <div class="no-print max-w-4xl w-full mb-6 flex flex-wrap items-center justify-between gap-4 bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+        <div class="space-y-0.5">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-xs font-bold">
+                <i data-lucide="check-check" class="w-3.5 h-3.5"></i>
+                <span>100% Single-Column ATS Verified & Audited</span>
+            </div>
+            <p class="text-xs text-slate-500">تم تدقيق ومطابقة جميع التواريخ والشهادات وساعات التدريب والروابط الرسمية</p>
+        </div>
+        <div class="flex items-center gap-3">
+            <button onclick="window.print()" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs flex items-center gap-2 shadow-sm transition-all hover:scale-105">
+                <i data-lucide="printer" class="w-4 h-4"></i>
+                <span>طباعة أو حفظ كـ PDF</span>
+            </button>
+            <a href="cv.html" class="px-4 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold text-xs flex items-center gap-1.5 transition-all" style="text-decoration: none;">
+                <i data-lucide="palette" class="w-4 h-4"></i>
+                <span>النسخة الملونة</span>
+            </a>
+            <a href="index.html" class="px-4 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold text-xs flex items-center gap-1.5 transition-all" style="text-decoration: none;">
+                <i data-lucide="globe" class="w-4 h-4"></i>
+                <span>البورتفوليو</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ATS Resume Sheet (Single-Column Standard) -->
+    <div class="page max-w-4xl w-full bg-white shadow-lg border border-slate-200 p-8 sm:p-12 space-y-5">
+
+        <!-- HEADER: Contact Information -->
+        <header class="text-center border-b border-slate-300 pb-5 space-y-1.5">
+            <h1 class="text-2xl sm:text-3xl font-extrabold uppercase tracking-wide text-slate-900">Malak Mohammed Ali Alkainai</h1>
+            <p class="text-sm font-bold text-slate-800 tracking-wide">
+                Mobile Application Developer (Flutter) | UI/UX Designer
+            </p>
+            <p class="text-xs text-slate-600 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 pt-1">
+                <span><b>Location:</b> Sana'a, Yemen</span>
+                <span>•</span>
+                <span><b>Phone / WhatsApp:</b> <a href="https://wa.me/967783808025" target="_blank" dir="ltr">+967 783808025</a></span>
+                <span>•</span>
+                <span><b>Email:</b> <a href="mailto:themoonmalaky@gmail.com">themoonmalaky@gmail.com</a></span>
+                <span>•</span>
+                <span><b>GitHub:</b> <a href="https://github.com/angel2005551" target="_blank">github.com/angel2005551</a></span>
+                <span>•</span>
+                <span><b>Portfolio:</b> <a href="https://angel2005551.github.io/portfolio/" target="_blank">angel2005551.github.io/portfolio</a></span>
+            </p>
+        </header>
+
+        <!-- PROFESSIONAL SUMMARY -->
+        <section class="space-y-1.5">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1">
+                Professional Summary
+            </h2>
+            <p class="text-xs text-slate-700 leading-relaxed text-justify">
+                Results-driven Mobile Application Developer and certified UI/UX Designer with a Bachelor of Science in Information Technology and 2 years of professional software engineering experience at Yemen Hosting Company. Proven track record of architecting, building, and publishing cross-platform applications live on both the Apple App Store and Google Play Store. Highly proficient in Flutter framework, Dart language, RESTful API integration, state management, and user-centered interface design in Figma. Adept at transforming complex user requirements into intuitive, engaging, and high-performance digital products that increase user retention and satisfaction.
+            </p>
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
+        <section class="space-y-1.5">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1">
+                Technical Skills & Core Competencies
+            </h2>
+            <div class="text-xs text-slate-700 space-y-1.5 leading-relaxed">
+                <div>
+                    <span class="font-bold text-slate-900">Mobile Development:</span> 
+                    Flutter Framework, Dart Language, iOS App Development (Xcode, TestFlight, App Store Connect), Android SDK (Google Play Console), Cross-Platform Architecture, RESTful APIs Integration, State Management (Provider, Riverpod, Bloc), SQLite Local Caching, Audio Streaming Services, Responsive Layouts.
+                </div>
+                <div>
+                    <span class="font-bold text-slate-900">UI / UX Design:</span> 
+                    Figma (Certified Interactive Prototyping), Wireframing, User Interface Design, User Experience Research, Usability Testing, Design Systems, Mobile Design Guidelines (Material 3, Apple Human Interface Guidelines).
+                </div>
+                <div>
+                    <span class="font-bold text-slate-900">Databases & Cloud Backend:</span> 
+                    Firebase (Authentication, Firestore, Cloud Messaging, Push Notifications), Supabase (PostgreSQL, Realtime DB, Auth), Git, GitHub, Version Control, Postman API Testing.
+                </div>
+                <div>
+                    <span class="font-bold text-slate-900">Computer Literacy & Office:</span> 
+                    ICDL Advanced Certified (Advanced Excel 98%, Access Database 96%, MS Word 97%, PowerPoint 96%), Windows OS.
+                </div>
+            </div>
+        </section>
+
+        <!-- PROFESSIONAL WORK EXPERIENCE -->
+        <section class="space-y-3">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1">
+                Professional Work Experience
+            </h2>
+
+            <!-- Experience 1: Yemen Hosting Company -->
+            <div class="space-y-1">
+                <div class="flex flex-col sm:flex-row sm:items-baseline justify-between text-xs">
+                    <div>
+                        <span class="font-bold text-slate-900 text-sm">Mobile Application Developer & UI/UX Specialist</span>
+                        <span class="text-slate-600 font-medium"> — Yemen Hosting Company (شركة الاستضافة اليمنية)</span>
+                    </div>
+                    <span class="font-semibold text-slate-600">Sana'a, Yemen | 2024 – Present (2 Years)</span>
+                </div>
+                <ul class="text-xs text-slate-700 list-disc list-outside pl-4 space-y-1 leading-relaxed">
+                    <li>Architected and developed cross-platform mobile client portals and self-service hosting account management applications using <b>Flutter & Dart</b>.</li>
+                    <li>Designed end-to-end user workflows, wireframes, and interactive prototypes in <b>Figma</b>, resulting in a <b>30% increase</b> in customer task completion and satisfaction ratings.</li>
+                    <li>Integrated secure REST APIs to deliver live server metrics, automated domain name lookups, subscription renewals, and real-time customer support ticketing.</li>
+                    <li>Conducted usability testing, gathered direct client feedback, and resolved performance bottlenecks across a wide variety of iOS and Android devices.</li>
+                    <li>Coordinated with system administrators and backend engineering teams to ensure high security, data privacy, and 99.9% application uptime.</li>
+                </ul>
+            </div>
+
+            <!-- Experience 2: Independent Production Deployments -->
+            <div class="space-y-1 pt-1">
+                <div class="flex flex-col sm:flex-row sm:items-baseline justify-between text-xs">
+                    <div>
+                        <span class="font-bold text-slate-900 text-sm">Independent Mobile App Developer & Designer</span>
+                        <span class="text-slate-600 font-medium"> — App Store & Google Play Deployments</span>
+                    </div>
+                    <span class="font-semibold text-slate-600">Sana'a, Yemen | 2024 – Present</span>
+                </div>
+                <ul class="text-xs text-slate-700 list-disc list-outside pl-4 space-y-1 leading-relaxed">
+                    <li>Designed and successfully launched 3+ production mobile applications on Google Play and Apple App Store, achieving verified downloads and high retention.</li>
+                    <li>Managed the entire application lifecycle: ideation, UI design in Figma, clean Flutter coding, QA testing, and app store compliance and deployment.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- FEATURED PUBLISHED APPLICATIONS -->
+        <section class="space-y-2.5">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1">
+                Featured Store Applications & Projects
+            </h2>
+
+            <!-- App 1: Sheikh Bin Hizam -->
+            <div class="text-xs space-y-1">
+                <div class="flex flex-col sm:flex-row sm:items-baseline justify-between">
+                    <span class="font-bold text-slate-900 text-xs">Sheikh Mohammed Bin Hizam Fatwa App (تطبيق فتاوى الشيخ محمد بن حزام البعداني)</span>
+                    <span class="font-semibold text-emerald-700">Live on iOS App Store & Google Play</span>
+                </div>
+                <p class="text-slate-700 leading-relaxed">
+                    Production cross-platform Islamic reference mobile application serving thousands of active queries and audio lessons. Features indexed search engine, background audio streaming playback, favorite bookmarks, and offline local caching.
+                </p>
+                <div class="text-[11px] text-slate-600 font-medium flex flex-wrap gap-x-3 gap-y-1">
+                    <span><b>Links:</b></span>
+                    <a href="https://apps.apple.com/us/app/%D9%81%D8%AA%D8%A7%D9%88%D9%89-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A7%D8%A8%D9%86-%D8%AD%D8%B2%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D8%B9%D8%AF%D8%A7%D9%86%D9%8A/id6755977712" target="_blank">Apple App Store</a>
+                    <span>•</span>
+                    <a href="https://play.google.com/store/apps/details?id=com.shibnhizam.fatawa" target="_blank">Google Play Store</a>
+                    <span>•</span>
+                    <a href="https://github.com/angel2005551/app-fataw-android" target="_blank">GitHub Repository</a>
+                </div>
+            </div>
+
+            <!-- App 2: The Nation Press -->
+            <div class="text-xs space-y-1 pt-1">
+                <div class="flex flex-col sm:flex-row sm:items-baseline justify-between">
+                    <span class="font-bold text-slate-900 text-xs">The Nation Press TNP (تطبيق الأمة برس)</span>
+                    <span class="font-semibold text-blue-700">Live on Apple App Store (iOS)</span>
+                </div>
+                <p class="text-slate-700 leading-relaxed">
+                    High-speed media and journalism iOS application delivering breaking news, in-depth political and economic analysis, and push notification alerts with responsive content layouts.
+                </p>
+                <div class="text-[11px] text-slate-600 font-medium flex flex-wrap gap-x-3 gap-y-1">
+                    <span><b>Links:</b></span>
+                    <a href="https://apps.apple.com/ye/app/the-nation-press-tnp/id1485759489" target="_blank">Apple App Store</a>
+                </div>
+            </div>
+
+            <!-- App 3: Shopping App & Figma UI/UX -->
+            <div class="text-xs space-y-1 pt-1">
+                <div class="flex flex-col sm:flex-row sm:items-baseline justify-between">
+                    <span class="font-bold text-slate-900 text-xs">Full E-Commerce Shopping App & Restaurant UI/UX Case Study</span>
+                    <span class="font-semibold text-slate-600">Flutter, Supabase & Figma</span>
+                </div>
+                <p class="text-slate-700 leading-relaxed">
+                    Engineered a complete shopping application featuring product catalog, cart, checkout, and admin dashboard integrated with Supabase and Firebase. Also authored an interactive Figma UI/UX system for restaurant deliveries.
+                </p>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="space-y-1.5">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1">
+                Education
+            </h2>
+            <div class="text-xs flex flex-col sm:flex-row sm:items-baseline justify-between">
+                <div>
+                    <span class="font-bold text-slate-900 text-sm">Bachelor of Science in Information Technology (IT)</span>
+                    <div class="text-slate-700">Alnokhbah International University for Science and Technology (جامعة النخبة الدولية للعلوم والتكنولوجيا)</div>
+                    <div class="text-slate-500 text-[11px]">Faculty of Engineering and Information Technology • Enrolled: 2021 – 2022 | Graduated: 2024 – 2025</div>
+                </div>
+                <span class="font-semibold text-slate-600 self-start sm:self-auto">Sana'a, Yemen</span>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS & LICENSES -->
+        <section class="space-y-1.5">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1">
+                Certifications & Professional Credentials
+            </h2>
+            <ul class="text-xs text-slate-700 list-disc list-outside pl-4 space-y-1.5 leading-relaxed">
+                <li>
+                    <b>Interactive UI & UX Design using Figma:</b> BIM Masters Center for Training and Qualification (Accredited by Ministry of Education & Scientific Research No. 34/2022). Completed 40 training hours with Overall Grade: <b>Excellent (ممتاز)</b> (Certificate No. BIM-3174, July 2025).
+                </li>
+                <li>
+                    <b>Design & Development of Mobile Applications using Flutter:</b> The Technology Community Center for Training and Consultation. Completed 80 comprehensive practical training hours in Flutter & Dart (Certificate No. 00006, Dec 2024).
+                </li>
+                <li>
+                    <b>ICDL Advanced Certification:</b> General Telecommunication Institute (G.T.I) — Scored with <b>Overall Grade: Excellent (ممتاز)</b> across all advanced modules: Advanced Excel (98%), Word (97%), Access Database (96%), and PowerPoint (96%) (Certificate No. A-274706, July 2025).
+                </li>
+            </ul>
+        </section>
+
+        <!-- LANGUAGES -->
+        <section class="space-y-1">
+            <h2 class="text-xs font-bold uppercase tracking-widest text-slate-900 border-b border-slate-300 pb-1">
+                Languages
+            </h2>
+            <p class="text-xs text-slate-700">
+                <b>Arabic:</b> Native Language (اللغة الأم) &nbsp;|&nbsp; <b>English:</b> Professional Working Proficiency (إجادة تامة لمتطلبات العمل البرمجي والتقني)
+            </p>
+        </section>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

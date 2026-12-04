@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>GitHub Banner Preview & Export - Malak Alkainai</title>
+<style>
+body { margin: 0; background: #111; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; font-family: Arial, sans-serif; }
+.preview-box { background: #111; border: 1px solid #333; border-radius: 8px; overflow: hidden; }
+.info { margin-top: 20px; color: #94a3b8; font-size: 13px; text-align: center; }
+.info a { color: #10b981; }
+.btn { margin: 10px; padding: 12px 24px; background: #10b981; color: #fff; border: none; border-radius: 8px; font-weight: bold; font-size: 13px; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn:hover { background: #059669; }
+img { display: block; max-width: 100%; }
+</style>
+</head>
+<body>
+  <div class="preview-box" style="max-width:1200px; width:100%;">
+    <img src="github-banner.svg" alt="Malak Alkainai GitHub Banner" style="width:100%; height:auto;" id="banner"/>
+  </div>
+
+  <div class="info">
+    <p>📐 Dimensions: <strong>1500 × 500 px</strong> — Perfect for GitHub Profile Background</p>
+    <div>
+      <a href="github-banner.svg" download="malak-github-banner.svg" class="btn">⬇ تحميل SVG (جودة عالية)</a>
+      <button onclick="exportPNG()" class="btn">⬇ تحميل PNG (للرفع على GitHub)</button>
+    </div>
+    <p style="margin-top:16px; color: #64748b;">بعد التحميل: GitHub Profile → Edit → Upload background photo</p>
+  </div>
+
+  <script>
+    function exportPNG() {
+      const img = new Image();
+      img.onload = function() {
+        const canvas = document.createElement('canvas');
+        canvas.width = 1500;
+        canvas.height = 500;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, 1500, 500);
+        const link = document.createElement('a');
+        link.download = 'malak-github-banner.png';
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+      };
+      img.src = 'github-banner.svg';
+    }
+  </script>
+</body>
+</html>

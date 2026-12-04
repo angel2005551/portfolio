@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#06091a"/>
+      <stop offset="50%" style="stop-color:#0a1628"/>
+      <stop offset="100%" style="stop-color:#0d1f10"/>
+    </linearGradient>
+
+    <!-- Emerald glow gradient -->
+    <radialGradient id="glowLeft" cx="20%" cy="50%" r="40%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:0.18"/>
+      <stop offset="100%" style="stop-color:#10b981;stop-opacity:0"/>
+    </radialGradient>
+
+    <!-- Teal glow right -->
+    <radialGradient id="glowRight" cx="85%" cy="40%" r="45%">
+      <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:0.14"/>
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0"/>
+    </radialGradient>
+
+    <!-- Center subtle glow -->
+    <radialGradient id="glowCenter" cx="50%" cy="50%" r="40%">
+      <stop offset="0%" style="stop-color:#14b8a6;stop-opacity:0.07"/>
+      <stop offset="100%" style="stop-color:#14b8a6;stop-opacity:0"/>
+    </radialGradient>
+
+    <!-- Phone gradient -->
+    <linearGradient id="phoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b"/>
+      <stop offset="100%" style="stop-color:#0f1a2e"/>
+    </linearGradient>
+
+    <!-- Screen gradient -->
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#065f46"/>
+      <stop offset="100%" style="stop-color:#0a1628"/>
+    </linearGradient>
+
+    <!-- Text shimmer -->
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="50%" style="stop-color:#ecfdf5"/>
+      <stop offset="100%" style="stop-color:#a7f3d0"/>
+    </linearGradient>
+
+    <!-- Green line gradient -->
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:0"/>
+      <stop offset="30%" style="stop-color:#10b981;stop-opacity:1"/>
+      <stop offset="70%" style="stop-color:#06b6d4;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0"/>
+    </linearGradient>
+
+    <!-- Dot pattern -->
+    <pattern id="dots" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#10b981" opacity="0.12"/>
+    </pattern>
+
+    <!-- Grid pattern -->
+    <pattern id="grid" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#10b981" stroke-width="0.3" opacity="0.08"/>
+    </pattern>
+
+    <!-- Glow filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Strong glow filter -->
+    <filter id="strongGlow">
+      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Soft blur -->
+    <filter id="softBlur">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+
+    <!-- Phone shadow -->
+    <filter id="phoneShadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-color="#10b981" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- === BACKGROUND === -->
+  <rect width="1500" height="500" fill="url(#bgGrad)"/>
+
+  <!-- Dot pattern overlay -->
+  <rect width="1500" height="500" fill="url(#dots)"/>
+
+  <!-- Grid overlay -->
+  <rect width="1500" height="500" fill="url(#grid)"/>
+
+  <!-- Ambient glow layers -->
+  <rect width="1500" height="500" fill="url(#glowLeft)"/>
+  <rect width="1500" height="500" fill="url(#glowRight)"/>
+  <rect width="1500" height="500" fill="url(#glowCenter)"/>
+
+
+  <!-- === CIRCUIT / CODE LINES (Left decorative area) === -->
+  <!-- Horizontal circuit lines -->
+  <line x1="0" y1="80" x2="250" y2="80" stroke="#10b981" stroke-width="1" opacity="0.25"/>
+  <line x1="0" y1="150" x2="180" y2="150" stroke="#10b981" stroke-width="0.8" opacity="0.18"/>
+  <line x1="0" y1="240" x2="220" y2="240" stroke="#06b6d4" stroke-width="1" opacity="0.22"/>
+  <line x1="0" y1="380" x2="200" y2="380" stroke="#10b981" stroke-width="0.8" opacity="0.2"/>
+  <line x1="0" y1="430" x2="140" y2="430" stroke="#14b8a6" stroke-width="0.6" opacity="0.15"/>
+
+  <!-- Vertical connectors -->
+  <line x1="80" y1="80" x2="80" y2="150" stroke="#10b981" stroke-width="0.8" opacity="0.2"/>
+  <line x1="140" y1="150" x2="140" y2="240" stroke="#06b6d4" stroke-width="0.8" opacity="0.18"/>
+  <line x1="60" y1="240" x2="60" y2="380" stroke="#10b981" stroke-width="0.8" opacity="0.18"/>
+
+  <!-- Circuit nodes (dots at junctions) -->
+  <circle cx="80" cy="80" r="3" fill="#10b981" opacity="0.5" filter="url(#glow)"/>
+  <circle cx="80" cy="150" r="3" fill="#10b981" opacity="0.4"/>
+  <circle cx="140" cy="150" r="4" fill="#06b6d4" opacity="0.5" filter="url(#glow)"/>
+  <circle cx="140" cy="240" r="3" fill="#06b6d4" opacity="0.4"/>
+  <circle cx="60" cy="240" r="3" fill="#10b981" opacity="0.4"/>
+  <circle cx="60" cy="380" r="4" fill="#10b981" opacity="0.5" filter="url(#glow)"/>
+  <circle cx="200" cy="380" r="2.5" fill="#10b981" opacity="0.4"/>
+
+  <!-- Right side circuit lines -->
+  <line x1="1500" y1="100" x2="1300" y2="100" stroke="#06b6d4" stroke-width="0.8" opacity="0.2"/>
+  <line x1="1500" y1="420" x2="1320" y2="420" stroke="#10b981" stroke-width="0.8" opacity="0.2"/>
+  <line x1="1420" y1="100" x2="1420" y2="200" stroke="#06b6d4" stroke-width="0.6" opacity="0.15"/>
+  <circle cx="1420" cy="100" r="3" fill="#06b6d4" opacity="0.4"/>
+  <circle cx="1420" cy="200" r="2.5" fill="#06b6d4" opacity="0.35"/>
+
+
+  <!-- === CODE TEXT SNIPPETS (subtle background) === -->
+  <text x="20" y="55" font-family="monospace" font-size="10" fill="#10b981" opacity="0.18">class FlutterApp extends StatelessWidget {</text>
+  <text x="20" y="70" font-family="monospace" font-size="10" fill="#06b6d4" opacity="0.15">  Widget build(BuildContext context) {</text>
+  <text x="20" y="120" font-family="monospace" font-size="10" fill="#10b981" opacity="0.14">  return MaterialApp(home: MalakPortfolio());</text>
+  <text x="20" y="135" font-family="monospace" font-size="10" fill="#14b8a6" opacity="0.12">}</text>
+
+  <text x="20" y="310" font-family="monospace" font-size="9" fill="#06b6d4" opacity="0.15">@override</text>
+  <text x="20" y="325" font-family="monospace" font-size="9" fill="#10b981" opacity="0.13">void initState() {</text>
+  <text x="20" y="340" font-family="monospace" font-size="9" fill="#14b8a6" opacity="0.12">  super.initState();</text>
+  <text x="20" y="355" font-family="monospace" font-size="9" fill="#10b981" opacity="0.11">  launchCareer();</text>
+  <text x="20" y="370" font-family="monospace" font-size="9" fill="#06b6d4" opacity="0.13">}</text>
+
+  <!-- Right side code hints -->
+  <text x="1240" y="460" font-family="monospace" font-size="9" fill="#10b981" opacity="0.13">// iOS &amp; Android ✓</text>
+  <text x="1240" y="478" font-family="monospace" font-size="9" fill="#06b6d4" opacity="0.12">// Figma UI/UX ✓</text>
+
+
+  <!-- === PHONE MOCKUP 1 (left-center area) === -->
+  <g transform="translate(260, 55) rotate(-8)" filter="url(#phoneShadow)">
+    <!-- Phone body -->
+    <rect x="0" y="0" width="110" height="200" rx="18" fill="url(#phoneGrad)" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.5"/>
+    <!-- Notch -->
+    <rect x="30" y="8" width="50" height="8" rx="4" fill="#0a1628"/>
+    <!-- Screen -->
+    <rect x="8" y="22" width="94" height="158" rx="6" fill="url(#screenGrad)"/>
+    <!-- App UI lines on screen -->
+    <rect x="14" y="30" width="82" height="16" rx="4" fill="#10b981" opacity="0.6"/>
+    <rect x="14" y="52" width="55" height="8" rx="3" fill="#ffffff" opacity="0.15"/>
+    <rect x="14" y="66" width="40" height="8" rx="3" fill="#ffffff" opacity="0.1"/>
+    <!-- Cards on screen -->
+    <rect x="14" y="84" width="82" height="38" rx="6" fill="#0d2d20" stroke="#10b981" stroke-width="0.6" stroke-opacity="0.4"/>
+    <rect x="20" y="90" width="30" height="26" rx="4" fill="#10b981" opacity="0.3"/>
+    <rect x="56" y="94" width="35" height="6" rx="2" fill="#ffffff" opacity="0.2"/>
+    <rect x="56" y="104" width="25" height="4" rx="2" fill="#10b981" opacity="0.4"/>
+
+    <rect x="14" y="128" width="82" height="38" rx="6" fill="#0d2d20" stroke="#06b6d4" stroke-width="0.6" stroke-opacity="0.4"/>
+    <rect x="20" y="134" width="30" height="26" rx="4" fill="#06b6d4" opacity="0.25"/>
+    <rect x="56" y="138" width="35" height="6" rx="2" fill="#ffffff" opacity="0.2"/>
+    <rect x="56" y="148" width="25" height="4" rx="2" fill="#06b6d4" opacity="0.4"/>
+
+    <!-- Home button indicator -->
+    <rect x="45" y="186" width="20" height="4" rx="2" fill="#10b981" opacity="0.4"/>
+  </g>
+
+  <!-- === PHONE MOCKUP 2 (slightly overlapping, rotated other way) === -->
+  <g transform="translate(345, 70) rotate(5)" filter="url(#phoneShadow)">
+    <rect x="0" y="0" width="100" height="185" rx="16" fill="#0f1a2e" stroke="#06b6d4" stroke-width="1.5" stroke-opacity="0.45"/>
+    <rect x="27" y="7" width="46" height="7" rx="3" fill="#0a1628"/>
+    <rect x="7" y="20" width="86" height="145" rx="5" fill="#081525"/>
+    <!-- Dashboard UI -->
+    <rect x="12" y="26" width="76" height="12" rx="4" fill="#06b6d4" opacity="0.5"/>
+    <!-- Stat boxes -->
+    <rect x="12" y="44" width="34" height="30" rx="5" fill="#0a2535" stroke="#06b6d4" stroke-width="0.5" stroke-opacity="0.5"/>
+    <text x="29" y="62" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#06b6d4" opacity="0.8">3+</text>
+    <rect x="52" y="44" width="36" height="30" rx="5" fill="#0a2535" stroke="#10b981" stroke-width="0.5" stroke-opacity="0.5"/>
+    <text x="70" y="62" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#10b981" opacity="0.8">UI</text>
+
+    <!-- Progress bars -->
+    <rect x="12" y="82" width="76" height="5" rx="2" fill="#0d2535"/>
+    <rect x="12" y="82" width="62" height="5" rx="2" fill="#10b981" opacity="0.6"/>
+    <rect x="12" y="92" width="76" height="5" rx="2" fill="#0d2535"/>
+    <rect x="12" y="92" width="50" height="5" rx="2" fill="#06b6d4" opacity="0.6"/>
+    <rect x="12" y="102" width="76" height="5" rx="2" fill="#0d2535"/>
+    <rect x="12" y="102" width="70" height="5" rx="2" fill="#14b8a6" opacity="0.6"/>
+
+    <rect x="12" y="116" width="76" height="34" rx="5" fill="#0a2030" stroke="#14b8a6" stroke-width="0.5" stroke-opacity="0.4"/>
+    <rect x="17" y="122" width="66" height="4" rx="2" fill="#ffffff" opacity="0.12"/>
+    <rect x="17" y="130" width="45" height="4" rx="2" fill="#14b8a6" opacity="0.4"/>
+    <rect x="17" y="138" width="55" height="4" rx="2" fill="#ffffff" opacity="0.08"/>
+
+    <rect x="37" y="173" width="26" height="4" rx="2" fill="#06b6d4" opacity="0.4"/>
+  </g>
+
+
+  <!-- === DECORATIVE FLOATING ELEMENTS === -->
+  <!-- Glowing orb top-left -->
+  <circle cx="150" cy="80" r="40" fill="#10b981" opacity="0.07" filter="url(#softBlur)"/>
+  <!-- Glowing orb bottom-right -->
+  <circle cx="1380" cy="380" r="60" fill="#06b6d4" opacity="0.08" filter="url(#softBlur)"/>
+  <!-- Small accent circles -->
+  <circle cx="510" cy="60" r="5" fill="#10b981" opacity="0.5" filter="url(#glow)"/>
+  <circle cx="540" cy="430" r="4" fill="#06b6d4" opacity="0.45" filter="url(#glow)"/>
+  <circle cx="1100" cy="80" r="3.5" fill="#10b981" opacity="0.5" filter="url(#glow)"/>
+  <circle cx="1180" cy="420" r="4.5" fill="#06b6d4" opacity="0.4" filter="url(#glow)"/>
+
+  <!-- Floating hexagons -->
+  <polygon points="490,30 505,22 520,30 520,46 505,54 490,46" fill="none" stroke="#10b981" stroke-width="0.8" opacity="0.25"/>
+  <polygon points="1200,440 1215,432 1230,440 1230,456 1215,464 1200,456" fill="none" stroke="#06b6d4" stroke-width="0.8" opacity="0.25"/>
+  <polygon points="1050,30 1062,23 1074,30 1074,44 1062,51 1050,44" fill="none" stroke="#14b8a6" stroke-width="0.7" opacity="0.2"/>
+
+
+  <!-- === SEPARATING LINE (between phone area and text) === -->
+  <line x1="490" y1="60" x2="490" y2="440" stroke="url(#lineGrad)" stroke-width="0.8" opacity="0.3" stroke-dasharray="4,8"/>
+
+
+  <!-- === MAIN TEXT AREA === -->
+
+  <!-- Availability badge -->
+  <rect x="530" y="110" width="210" height="26" rx="13" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-width="1" stroke-opacity="0.5"/>
+  <circle cx="547" cy="123" r="4" fill="#10b981" opacity="0.9"/>
+  <circle cx="547" cy="123" r="4" fill="#10b981" opacity="0.4">
+    <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;0;0.4" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="558" y="128" font-family="'Inter', Arial, sans-serif" font-size="11" font-weight="600" fill="#10b981" letter-spacing="0.5">Open for Work · متاحة للعمل</text>
+
+  <!-- Main Name -->
+  <text x="530" y="210" font-family="'Inter', Arial, sans-serif" font-size="62" font-weight="800" fill="url(#nameGrad)" letter-spacing="-1" filter="url(#glow)">Malak Alkainai</text>
+
+  <!-- Subtitle separator line -->
+  <rect x="530" y="225" width="380" height="2" rx="1" fill="url(#lineGrad)"/>
+
+  <!-- Role title -->
+  <text x="530" y="265" font-family="'Inter', Arial, sans-serif" font-size="20" font-weight="600" fill="#34d399" letter-spacing="0.5">Flutter Developer  ·  UI/UX Designer</text>
+
+  <!-- Sub role -->
+  <text x="530" y="298" font-family="'Inter', Arial, sans-serif" font-size="14" font-weight="400" fill="#94a3b8" letter-spacing="1">iOS  &amp;  Android  ·  Figma  ·  Firebase  ·  Supabase</text>
+
+  <!-- Thin divider -->
+  <rect x="530" y="318" width="300" height="1" rx="0.5" fill="#1e3a2e" opacity="0.8"/>
+
+  <!-- Store badges text -->
+  <text x="530" y="345" font-family="'Inter', Arial, sans-serif" font-size="12" fill="#64748b" letter-spacing="0.5">Apps live on</text>
+  <rect x="618" y="331" width="100" height="22" rx="5" fill="#1c1c1e"/>
+  <text x="668" y="346" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">🍎 App Store</text>
+  <rect x="728" y="331" width="110" height="22" rx="5" fill="#01875f"/>
+  <text x="783" y="346" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">▶ Google Play</text>
+
+  <!-- GitHub link -->
+  <text x="530" y="385" font-family="'Inter', Arial, sans-serif" font-size="13" font-weight="500" fill="#10b981" letter-spacing="0.5">⌨ github.com/angel2005551</text>
+
+  <!-- Contact  -->
+  <text x="530" y="410" font-family="'Inter', Arial, sans-serif" font-size="13" font-weight="400" fill="#64748b" letter-spacing="0.5">📍 Sana'a, Yemen  ·  WhatsApp: +967 783808025</text>
+
+
+  <!-- === SKILL TAGS (bottom right) === -->
+  <!-- Flutter -->
+  <rect x="1050" y="150" width="90" height="30" rx="8" fill="#0a2535" stroke="#54c5f8" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="1095" y="170" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="12" font-weight="600" fill="#54c5f8">Flutter</text>
+
+  <!-- Dart -->
+  <rect x="1155" y="150" width="80" height="30" rx="8" fill="#0a2535" stroke="#00b4ab" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="1195" y="170" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="12" font-weight="600" fill="#00b4ab">Dart</text>
+
+  <!-- Figma -->
+  <rect x="1050" y="195" width="80" height="30" rx="8" fill="#0a2020" stroke="#a259ff" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="1090" y="215" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="12" font-weight="600" fill="#a259ff">Figma</text>
+
+  <!-- Firebase -->
+  <rect x="1145" y="195" width="90" height="30" rx="8" fill="#1a1500" stroke="#ffca28" stroke-width="1" stroke-opacity="0.4"/>
+  <text x="1190" y="215" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="12" font-weight="600" fill="#ffca28">Firebase</text>
+
+  <!-- iOS -->
+  <rect x="1050" y="240" width="65" height="30" rx="8" fill="#1a1a1a" stroke="#888" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="1082" y="260" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="12" font-weight="600" fill="#aaa">iOS</text>
+
+  <!-- Android -->
+  <rect x="1130" y="240" width="90" height="30" rx="8" fill="#0a2010" stroke="#3ddc84" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="1175" y="260" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="12" font-weight="600" fill="#3ddc84">Android</text>
+
+  <!-- Supabase -->
+  <rect x="1050" y="285" width="95" height="30" rx="8" fill="#0a1f15" stroke="#3ecf8e" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="1097" y="305" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="12" font-weight="600" fill="#3ecf8e">Supabase</text>
+
+  <!-- UI/UX -->
+  <rect x="1160" y="285" width="75" height="30" rx="8" fill="#1a0a2e" stroke="#c084fc" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="1197" y="305" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="12" font-weight="600" fill="#c084fc">UI / UX</text>
+
+  <!-- Year of experience label -->
+  <text x="1130" y="345" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="11" fill="#475569" letter-spacing="1">2+ YEARS EXPERIENCE</text>
+
+
+  <!-- === BOTTOM BORDER GLOW === -->
+  <rect x="0" y="493" width="1500" height="7" fill="url(#lineGrad)" opacity="0.7" rx="0"/>
+
+  <!-- TOP subtle glow line -->
+  <rect x="0" y="0" width="1500" height="2" fill="url(#lineGrad)" opacity="0.4" rx="0"/>
+
+</svg>
